@@ -1,0 +1,14 @@
+{
+ "_comment": "Abilities that make a Pokemon immune to attacking types. Keys are PokeAPI ability slugs.",
+ "levitate": ["ground"],
+ "earth-eater": ["ground"],
+ "flash-fire": ["fire"],
+ "well-baked-body": ["fire"],
+ "water-absorb": ["water"],
+ "storm-drain": ["water"],
+ "dry-skin": ["water"],
+ "volt-absorb": ["electric"],
+ "lightning-rod": ["electric"],
+ "motor-drive": ["electric"],
+ "sap-sipper": ["grass"]
+}

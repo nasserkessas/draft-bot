@@ -1,0 +1,3 @@
+{
+ "_comment": "Force the ability used for type immunities, keyed by PokeAPI pokemon slug. Example: \"emolga\": \"motor-drive\". Without an entry, all of a Pokemon's non-hidden abilities count."
+}

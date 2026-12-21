@@ -1,0 +1,10 @@
+{
+ "_comment": "Map names as coaches write them (lowercased, or their auto-generated slug) to PokeAPI pokemon slugs, for names the bot can't work out itself.",
+ "ogerpon-c": "ogerpon-cornerstone-mask",
+ "ogerpon-w": "ogerpon-wellspring-mask",
+ "ogerpon-h": "ogerpon-hearthflame-mask",
+ "tauros-paldea-aqua": "tauros-paldea-aqua-breed",
+ "tauros-paldea-blaze": "tauros-paldea-blaze-breed",
+ "tauros-paldea": "tauros-paldea-combat-breed",
+ "urshifu": "urshifu-single-strike"
+}
